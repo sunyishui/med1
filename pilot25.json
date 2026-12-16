@@ -1,0 +1,266 @@
+{
+  "commit": "d8040c7485ffbc74ef3cce07492beabb68ae150b",
+  "documents": [
+    {
+      "paragraphs": 3,
+      "nodes": 15,
+      "relations": 9,
+      "raw_refs": 0,
+      "refs": 384,
+      "twohop": 0
+    },
+    {
+      "paragraphs": 2,
+      "nodes": 8,
+      "relations": 3,
+      "raw_refs": 0,
+      "refs": 0,
+      "twohop": 0
+    },
+    {
+      "paragraphs": 4,
+      "nodes": 19,
+      "relations": 0,
+      "raw_refs": 0,
+      "refs": 0,
+      "twohop": 0
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 17,
+      "relations": 6,
+      "raw_refs": 0,
+      "refs": 3680,
+      "twohop": 40704
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 14,
+      "relations": 10,
+      "raw_refs": 0,
+      "refs": 638,
+      "twohop": 8449
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 22,
+      "relations": 12,
+      "raw_refs": 0,
+      "refs": 1018,
+      "twohop": 3831
+    },
+    {
+      "paragraphs": 4,
+      "nodes": 13,
+      "relations": 4,
+      "raw_refs": 0,
+      "refs": 2099,
+      "twohop": 22731
+    },
+    {
+      "paragraphs": 5,
+      "nodes": 26,
+      "relations": 14,
+      "raw_refs": 0,
+      "refs": 959,
+      "twohop": 11677
+    },
+    {
+      "paragraphs": 4,
+      "nodes": 17,
+      "relations": 15,
+      "raw_refs": 0,
+      "refs": 573,
+      "twohop": 27
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 11,
+      "relations": 8,
+      "raw_refs": 0,
+      "refs": 1392,
+      "twohop": 12594
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 10,
+      "relations": 3,
+      "raw_refs": 0,
+      "refs": 823,
+      "twohop": 9837
+    },
+    {
+      "paragraphs": 4,
+      "nodes": 14,
+      "relations": 8,
+      "raw_refs": 0,
+      "refs": 1572,
+      "twohop": 19369
+    },
+    {
+      "paragraphs": 5,
+      "nodes": 26,
+      "relations": 7,
+      "raw_refs": 0,
+      "refs": 1327,
+      "twohop": 18229
+    },
+    {
+      "paragraphs": 5,
+      "nodes": 10,
+      "relations": 6,
+      "raw_refs": 0,
+      "refs": 2558,
+      "twohop": 30513
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 9,
+      "relations": 3,
+      "raw_refs": 0,
+      "refs": 1661,
+      "twohop": 14754
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 11,
+      "relations": 3,
+      "raw_refs": 0,
+      "refs": 2608,
+      "twohop": 33354
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 7,
+      "relations": 1,
+      "raw_refs": 0,
+      "refs": 408,
+      "twohop": 5872
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 11,
+      "relations": 8,
+      "raw_refs": 0,
+      "refs": 74,
+      "twohop": 0
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 10,
+      "relations": 6,
+      "raw_refs": 0,
+      "refs": 1265,
+      "twohop": 16130
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 12,
+      "relations": 9,
+      "raw_refs": 0,
+      "refs": 462,
+      "twohop": 5577
+    },
+    {
+      "paragraphs": 4,
+      "nodes": 13,
+      "relations": 5,
+      "raw_refs": 0,
+      "refs": 1713,
+      "twohop": 22491
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 14,
+      "relations": 9,
+      "raw_refs": 0,
+      "refs": 0,
+      "twohop": 0
+    },
+    {
+      "paragraphs": 4,
+      "nodes": 15,
+      "relations": 10,
+      "raw_refs": 0,
+      "refs": 1013,
+      "twohop": 14003
+    },
+    {
+      "paragraphs": 2,
+      "nodes": 10,
+      "relations": 0,
+      "raw_refs": 0,
+      "refs": 0,
+      "twohop": 0
+    },
+    {
+      "paragraphs": 3,
+      "nodes": 9,
+      "relations": 3,
+      "raw_refs": 0,
+      "refs": 0,
+      "twohop": 0
+    }
+  ],
+  "questions": [
+    {
+      "target": "7547656",
+      "5": "7547656",
+      "25": "7547656",
+      "sent": 167
+    },
+    {
+      "target": "8521557",
+      "5": "8521557",
+      "25": "8521557",
+      "sent": 0
+    },
+    {
+      "target": "9542484",
+      "5": "9542484",
+      "25": "16809243",
+      "sent": 201
+    },
+    {
+      "target": "10201555",
+      "5": "10201555",
+      "25": "10201555",
+      "sent": 161
+    },
+    {
+      "target": "10411439",
+      "5": "10411439",
+      "25": "10411439",
+      "sent": 132
+    }
+  ],
+  "q3_ratings": [
+    "totally not similar",
+    "totally not similar",
+    "general",
+    "totally not similar",
+    "totally not similar",
+    "totally not similar",
+    "totally not similar",
+    "totally not similar",
+    "totally not similar",
+    "totally not similar",
+    "totally not similar",
+    "not similar",
+    "not similar",
+    "totally not similar",
+    "totally not similar",
+    "totally not similar",
+    "totally not similar",
+    "not similar",
+    "totally not similar",
+    "general",
+    "totally not similar",
+    "totally not similar",
+    "totally not similar",
+    "totally not similar",
+    "totally not similar"
+  ],
+  "cache": 77,
+  "live": 114
+}
