@@ -1,0 +1,46 @@
+{
+  "seconds": {
+    "extract": 119.515,
+    "summary": 69.233,
+    "rating": 50.362,
+    "answer1": 34.797,
+    "answer2": 39.39
+  },
+  "documents": [
+    {
+      "nodes": 15,
+      "relations": 9,
+      "raw_refs": 0,
+      "refs": 384,
+      "twohop": 0
+    },
+    {
+      "nodes": 8,
+      "relations": 3,
+      "raw_refs": 0,
+      "refs": 0,
+      "twohop": 0
+    },
+    {
+      "nodes": 19,
+      "relations": 0,
+      "raw_refs": 0,
+      "refs": 0,
+      "twohop": 0
+    },
+    {
+      "nodes": 17,
+      "relations": 6,
+      "raw_refs": 0,
+      "refs": 3680,
+      "twohop": 40704
+    },
+    {
+      "nodes": 14,
+      "relations": 10,
+      "raw_refs": 0,
+      "refs": 638,
+      "twohop": 8449
+    }
+  ]
+}
